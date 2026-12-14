@@ -566,6 +566,26 @@ Description: Run every executable as a least-privilege capsule
 
 Package: cantainer
 Architecture: amd64
+Version: 0.0.39-1
+Priority: optional
+Section: utils
+Maintainer: Arie Radle <arie.radle@gmail.com>
+Installed-Size: 16596
+Filename: pool/main/cantainer_0.0.39-1_amd64.deb
+Size: 4674012
+MD5sum: da83bc9a704ca6256b92fd940df8c91d
+SHA1: fc9d6b216f2099e764d473e508c068f2476079aa
+SHA256: ef417386b77970aecc3168921fb606c79682cb304bb056ad07e0c48736f521aa
+SHA512: cf0b3e566cb58e0a5d9cf79bdbd977db65b2de3164fd9ed6f206d17c12c34166ea8b0182265fe23b00501d1ada296c6c7f647a0fb79f479a84eb10b7fb3268bc
+Homepage: https://github.com/cantainer/cantainer
+Description: Run every executable as a least-privilege capsule
+ Cantainer runs a program as a "cant": it can touch only what its manifest
+ declares and the files named on its command line. The kernel enforces this
+ with Landlock and seccomp. No daemon, no root. Installs the `cant` and
+ `canx` commands.
+
+Package: cantainer
+Architecture: amd64
 Version: 0.0.4-1
 Priority: optional
 Section: utils
