@@ -42,7 +42,7 @@ RELEASES=https://github.com/cantainer/cantainer/releases
 LATEST_URL=https://cantainer.github.io/packages/install.sh
 DOCS=https://cantainer.github.io/cantainer/latest/getting-started
 # The release that published this script (written in by the release); `latest` from a checkout.
-PUBLISHED_VERSION=0.0.53
+PUBLISHED_VERSION=0.0.54
 
 say() { printf 'install.sh: %s\n' "$*" >&2; }
 fail() {
